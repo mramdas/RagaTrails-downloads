@@ -1,0 +1,796 @@
+{
+  "year": 2027,
+  "title": "Raga & Temple Trail",
+  "subtitle": "Temple, music & heritage — private study desk",
+  "guidingQuestion": "How did sacred architecture become a medium through which philosophy, music, dance, literature and community life were expressed and preserved?",
+  "weeklyRule": "Every week, make one connection across at least two domains — for example a hymn and a temple, a sculpture and a dance tradition, or an inscription and a music institution.",
+  "compositions": [
+    {
+      "id": "jambupathe-mam-pahi",
+      "title": "Jambupathe Mam Pahi",
+      "raga": "Yamuna Kalyani",
+      "temple": "Jambukeswarar / Tiruvanaikaval",
+      "angle": "Water element tradition; study lyrics, temple context and musical versions."
+    },
+    {
+      "id": "ananda-natana-prakasam",
+      "title": "Ananda Natana Prakasam",
+      "raga": "Kedaram",
+      "temple": "Chidambaram / Nataraja",
+      "angle": "Dance, iconography and the sacred space; verify lyric details from a reliable edition."
+    },
+    {
+      "id": "arunachalanatham",
+      "title": "Arunachalanatham",
+      "raga": "Saranga",
+      "temple": "Arunachaleswarar / Tiruvannamalai",
+      "angle": "Temple, sacred hill and Dikshitar's references."
+    },
+    {
+      "id": "chintaya-makanda",
+      "title": "Chintaya Makanda",
+      "raga": "Bhairavi",
+      "temple": "Kamakshi / Kanchipuram",
+      "angle": "Study the composition's textual and temple references using a critical source."
+    },
+    {
+      "id": "sri-subrahmanyaya-namaste",
+      "title": "Sri Subrahmanyaya Namaste",
+      "raga": "Kambhoji",
+      "temple": "Subrahmanya / Tiruchendur",
+      "angle": "Explore deity, temple geography and composition context; verify exact sthala associations."
+    }
+  ],
+  "resources": [
+    {
+      "kind": "course",
+      "title": "Hindu Temples — Oxford Centre for Hindu Studies",
+      "url": "https://ochsonline.org/course/hindu-temples/",
+      "note": "Self-paced; seven sessions."
+    },
+    {
+      "kind": "course",
+      "title": "Hindu Devotional Music and Chant — OCHS",
+      "url": "https://ld.ochsonline.org/course/hinduism-sacred-sound-chant-music/",
+      "note": "Verify enrolment dates before paying."
+    },
+    {
+      "kind": "site",
+      "title": "IGNCA Southern Regional Centre, Bengaluru",
+      "url": "https://ignca.gov.in/regional-centers/southern-regional-centre/",
+      "note": "Local lectures and temple traditions."
+    },
+    {
+      "kind": "book",
+      "title": "Rhythms in Stone: The Temples of South India",
+      "author": "Indira Menon",
+      "isbn": "9788190359139",
+      "url": "https://books.google.com/books?id=Ym17YA_jhCgC",
+      "previewUrl": "https://books.google.com/books?id=Ym17YA_jhCgC",
+      "buyUrl": "https://www.amazon.com/Rhythms-stone-temples-South-India/dp/8190359134",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9788190359139-M.jpg",
+      "note": "Temples, architecture, history and music. Preview on Google Books; buy a print copy."
+    },
+    {
+      "kind": "book",
+      "title": "The Temple Architecture of India",
+      "author": "Adam Hardy",
+      "isbn": "9780470028278",
+      "url": "https://www.wiley.com/en-us/The+Temple+Architecture+of+India-p-9780470028278",
+      "previewUrl": "https://books.google.com/books?id=ofUVAQAAIAAJ",
+      "buyUrl": "https://www.exoticindiaart.com/book/details/temple-architecture-of-india-nac078/",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9780470028278-M.jpg",
+      "note": "Deeper Nagara and Dravida reference. No free full PDF from the publisher."
+    },
+    {
+      "kind": "book",
+      "title": "Poems to Siva: The Hymns of the Tamil Saints",
+      "author": "Indira Viswanathan Peterson",
+      "isbn": "9788120807846",
+      "url": "https://www.mlbd.in/products/poems-to-siva-the-hymns-of-the-tamil-saints-indira-viswanathan-peterson-9788120807846-8120807847",
+      "buyUrl": "https://www.motilalbanarsidass.com/en-us/products/poems-to-siva",
+      "previewUrl": "https://books.google.com/books?q=Poems+to+Siva+Peterson",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9788120807846-M.jpg",
+      "note": "Tevaram translations and commentary. Buy from Motilal / MLBD."
+    },
+    {
+      "kind": "book",
+      "title": "The Hindu Temple",
+      "author": "Stella Kramrisch",
+      "isbn": "9788120802223",
+      "url": "https://books.google.com/books?q=The+Hindu+Temple+Kramrisch",
+      "buyUrl": "https://www.motilalbanarsidass.com/products/the-hindu-temple-vol-i-and-ii",
+      "coverUrl": "https://covers.openlibrary.org/b/isbn/9788120802223-M.jpg",
+      "note": "Selective chapters for iconography. Use a purchased or library copy."
+    },
+    {
+      "kind": "site",
+      "title": "UNESCO: Great Living Chola Temples",
+      "url": "https://whc.unesco.org/en/list/250/",
+      "note": "Heritage overview. Free ICOMOS advisory evaluation PDF available.",
+      "pdfUrl": "https://whc.unesco.org/archive/advisory_body_evaluation/250bis.pdf"
+    },
+    {
+      "kind": "site",
+      "title": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/",
+      "note": "Site-specific official material."
+    }
+  ],
+  "months": [
+    {
+      "id": "2027-01",
+      "title": "January — Foundations",
+      "focus": "Learning how to look at a temple",
+      "musicCue": "Begin listening notes with context, not only raga",
+      "templeCue": "Temple anatomy and sacred space",
+      "music": [
+        "Start a habit: one short listening note each week (composer/tradition, raga, text, uncertainty)",
+        "Skim how concert platform and temple sound differ — hold questions for June"
+      ],
+      "temple": [
+        "Learn garbhagriha, vimana, gopuram, mandapa, prakara, bali-pitha, dhvaja-stambha, temple tank",
+        "Begin OCHS Hindu Temples course; open Rhythms in Stone; build a 15–20 term glossary"
+      ],
+      "connect": "Link one architectural term to how a listener moves through the temple — and what a concert hall does differently.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "One course lecture or scholarly talk. Write 5 takeaways and 3 questions."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Opening chapters of Rhythms in Stone or OCHS notes. Record page numbers."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "One composition or hymn. Note tradition, raga, text, context, uncertainty."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Link architecture and listening. Update the research notebook."
+        }
+      ],
+      "research": [
+        "Which glossary terms can I point to on a local temple plan?",
+        "What am I observing vs what needs a source?"
+      ],
+      "field": "Visit one historic Bengaluru-area temple. Sketch layout, note elements where photography is permitted.",
+      "output": "RagaTrails: temple field-note format idea. Substack: Why I want to read temples as cultural archives.",
+      "links": [
+        {
+          "kind": "course",
+          "title": "Hindu Temples — Oxford Centre for Hindu Studies",
+          "url": "https://ochsonline.org/course/hindu-temples/",
+          "note": "Self-paced; seven sessions."
+        },
+        {
+          "kind": "book",
+          "title": "Rhythms in Stone: The Temples of South India",
+          "author": "Indira Menon",
+          "isbn": "9788190359139",
+          "url": "https://books.google.com/books?id=Ym17YA_jhCgC",
+          "previewUrl": "https://books.google.com/books?id=Ym17YA_jhCgC",
+          "buyUrl": "https://www.amazon.com/Rhythms-stone-temples-South-India/dp/8190359134",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9788190359139-M.jpg",
+          "note": "Temples, architecture, history and music. Preview on Google Books; buy a print copy."
+        }
+      ]
+    },
+    {
+      "id": "2027-02",
+      "title": "February — Pallava and Chalukya",
+      "focus": "Early South Indian forms",
+      "musicCue": "Regional style as a listening question",
+      "templeCue": "Rock-cut vs structural temples",
+      "music": [
+        "Note any early repertoire links you meet in lectures — mark uncertain",
+        "Keep listening notes with place names when a recording claims one"
+      ],
+      "temple": [
+        "Mahabalipuram, Kanchipuram, Badami/Pattadakal in Rhythms in Stone",
+        "Start selected Adam Hardy chapters on Dravida development"
+      ],
+      "connect": "Compare how rock-cut and structural forms shape movement — and what that means for where music might have been heard.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Lecture or talk on early Dravida forms."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Hardy or Menon sections on Pallava/Chalukya."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "One piece; note whether any sthala claim is sourced."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Rock-cut vs structural — one written connection."
+        }
+      ],
+      "research": [
+        "What changes between rock-cut and structural plans at one site family?",
+        "Which claims about early music at these sites have a published source?"
+      ],
+      "field": "Plan Aihole–Badami–Pattadakal (2–3 days) or a shorter Pallava study via museum/lecture.",
+      "output": "Architecture glossary notes. Substack: rock-cut and structural forms compared.",
+      "links": [
+        {
+          "kind": "book",
+          "title": "Rhythms in Stone: The Temples of South India",
+          "author": "Indira Menon",
+          "isbn": "9788190359139",
+          "url": "https://books.google.com/books?id=Ym17YA_jhCgC",
+          "previewUrl": "https://books.google.com/books?id=Ym17YA_jhCgC",
+          "buyUrl": "https://www.amazon.com/Rhythms-stone-temples-South-India/dp/8190359134",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9788190359139-M.jpg",
+          "note": "Temples, architecture, history and music. Preview on Google Books; buy a print copy."
+        },
+        {
+          "kind": "book",
+          "title": "The Temple Architecture of India",
+          "author": "Adam Hardy",
+          "isbn": "9780470028278",
+          "url": "https://www.wiley.com/en-us/The+Temple+Architecture+of+India-p-9780470028278",
+          "previewUrl": "https://books.google.com/books?id=ofUVAQAAIAAJ",
+          "buyUrl": "https://www.exoticindiaart.com/book/details/temple-architecture-of-india-nac078/",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9780470028278-M.jpg",
+          "note": "Deeper Nagara and Dravida reference. No free full PDF from the publisher."
+        }
+      ]
+    },
+    {
+      "id": "2027-03",
+      "title": "March — Philosophy and symbolism",
+      "focus": "Temple as sacred space; Saiva Siddhanta basics",
+      "musicCue": "Nataraja and sacred dance sound",
+      "templeCue": "Agama, practice, sthala-purana, modern reading",
+      "music": [
+        "Listen with Nataraja iconography in mind — label interpretation separately",
+        "One introductory lecture on Saiva Siddhanta"
+      ],
+      "temple": [
+        "Pati, Pasu, Pasam at introductory level",
+        "Distinguish Agamic prescription, local practice, sthala-purana, modern interpretation"
+      ],
+      "connect": "For one symbol (e.g. Nataraja), separate observed form, traditional account, and scholarly reading.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Saiva Siddhanta or Nataraja lecture."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Short reliable piece on Nataraja iconography."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "A piece linked to Shiva/Nataraja — note uncertainty."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Symbol / source / interpretation note."
+        }
+      ],
+      "research": [
+        "What can I see at a Shiva temple without a guide?",
+        "Which Nataraja claims need a cited source?"
+      ],
+      "field": "Focused visit to a Shiva temple. Record observable vs needs-source.",
+      "output": "Symbol/source/interpretation fields in notes. Substack: careful Nataraja explainer.",
+      "links": [
+        {
+          "kind": "course",
+          "title": "Hindu Temples — Oxford Centre for Hindu Studies",
+          "url": "https://ochsonline.org/course/hindu-temples/",
+          "note": "Self-paced; seven sessions."
+        }
+      ]
+    },
+    {
+      "id": "2027-04",
+      "title": "April — Nayanmars and Tevaram",
+      "focus": "Tamil Bhakti; sacred geography",
+      "musicCue": "Tevaram in Oduvar tradition",
+      "templeCue": "Paadal Petra Sthalam hymn–place link",
+      "music": [
+        "Peterson Poems to Siva — selected hymns with commentary",
+        "Listen to Tevaram in Oduvar tradition where recordings exist"
+      ],
+      "temple": [
+        "Appar, Sambandar, Sundarar — lives and sacred geography",
+        "How hymns describe deity, place, ritual, landscape"
+      ],
+      "connect": "One hymn, one temple, one landscape — verify the sthala identification.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Talk or notes on Tevaram sacred geography."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Peterson — one hymn with commentary."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Tevaram recording; note tradition and text."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Hymn–temple–landscape note."
+        }
+      ],
+      "research": [
+        "Is this Paadal Petra identification sourced?",
+        "What does the hymn say about the place that I can check on site?"
+      ],
+      "field": "Visit or revisit a Paadal Petra Sthalam if practical; verify hymn–place relationship.",
+      "output": "Composition/deity/temple entry type. Substack: one hymn, one temple, one landscape.",
+      "links": [
+        {
+          "kind": "book",
+          "title": "Poems to Siva: The Hymns of the Tamil Saints",
+          "author": "Indira Viswanathan Peterson",
+          "isbn": "9788120807846",
+          "url": "https://www.mlbd.in/products/poems-to-siva-the-hymns-of-the-tamil-saints-indira-viswanathan-peterson-9788120807846-8120807847",
+          "buyUrl": "https://www.motilalbanarsidass.com/en-us/products/poems-to-siva",
+          "previewUrl": "https://books.google.com/books?q=Poems+to+Siva+Peterson",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9788120807846-M.jpg",
+          "note": "Tevaram translations and commentary. Buy from Motilal / MLBD."
+        }
+      ]
+    },
+    {
+      "id": "2027-05",
+      "title": "May — Dikshitar temple kritis",
+      "focus": "How a kriti encodes deity, temple, mythology, iconography",
+      "musicCue": "Jambupathe, Ananda Natana Prakasam, Arunachalanatham",
+      "templeCue": "Map lyric references to temple and iconography",
+      "music": [
+        "Study 3–5 temple kritis from trustworthy lyric editions",
+        "Compare performances; do not invent temple history from a concert listing"
+      ],
+      "temple": [
+        "For one kriti, list deity, place, and iconographic references in the text",
+        "Check each claim against a source"
+      ],
+      "connect": "Choose one composition and map its references to the actual temple.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Musicological or lyric talk on a Dikshitar temple kriti."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Reliable lyric edition + notes."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Two versions of one kriti; note pathantara without inventing."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Composition → temple map."
+        }
+      ],
+      "research": [
+        "Which lyric lines name the sthala or icon?",
+        "What remains unverified?"
+      ],
+      "field": "Map one composition to temple/iconography using sources — site visit if possible.",
+      "output": "Link listening to composition + temple context. Substack: composition-led temple essay.",
+      "links": []
+    },
+    {
+      "id": "2027-06",
+      "title": "June — Temple sound",
+      "focus": "Oduvar, nagaswaram, ritual music, concert platform",
+      "musicCue": "Temple traditions vs modern concert",
+      "templeCue": "Festival processions and ritual setting",
+      "music": [
+        "OCHS Hindu Devotional Music and Chant if enrolment fits; else recordings + IGNCA talks",
+        "Scholarly notes on Oduvar traditions"
+      ],
+      "temple": [
+        "Observe setting, repertoire, and function at a festival or performance",
+        "Distinguish temple tradition from concert platform"
+      ],
+      "connect": "Document listening context — place, function, repertoire — not only artist and raga.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Devotional music / Oduvar lecture."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Article on temple sound or nagaswaram tradition."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Ritual or festival recording; note function."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Temple vs concert platform — one paragraph."
+        }
+      ],
+      "research": [
+        "What can a modern concert listing not prove about temple history?",
+        "Which instruments appear in both sculpture and living practice?"
+      ],
+      "field": "Attend a temple festival, devotional singing, or classical performance with attention to setting.",
+      "output": "Listening context fields. Substack: temple soundscapes.",
+      "links": [
+        {
+          "kind": "course",
+          "title": "Hindu Devotional Music and Chant — OCHS",
+          "url": "https://ld.ochsonline.org/course/hinduism-sacred-sound-chant-music/",
+          "note": "Verify enrolment dates before paying."
+        },
+        {
+          "kind": "site",
+          "title": "IGNCA Southern Regional Centre, Bengaluru",
+          "url": "https://ignca.gov.in/regional-centers/southern-regional-centre/",
+          "note": "Local lectures and temple traditions."
+        }
+      ]
+    },
+    {
+      "id": "2027-07",
+      "title": "July — Inscriptions",
+      "focus": "Temple as institution; epigraphy basics",
+      "musicCue": "Musicians and dancers in the record",
+      "templeCue": "Donors, land, festivals, endowments",
+      "music": [
+        "Search published translations for musicians, dancers, instruments",
+        "Do not infer beyond the inscription text"
+      ],
+      "temple": [
+        "Basics of reading published inscription translations (ASI/IGNCA)",
+        "What inscriptions can establish vs what they cannot"
+      ],
+      "connect": "Reconstruct one short story from a single documented inscription that mentions music or festival.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Epigraphy intro lecture or notes."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "One published inscription translation."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Optional: repertoire named in festival context."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Inscription → institution note."
+        }
+      ],
+      "research": [
+        "Where are inscription panels on my next site — and are published readings available?",
+        "Does this text mention musicians, dancers, or lamps for festivals?"
+      ],
+      "field": "Identify inscription panels only where access is permitted; locate published readings later.",
+      "output": "Evidence/source links. Substack: story from one inscription.",
+      "links": [
+        {
+          "kind": "site",
+          "title": "Archaeological Survey of India",
+          "url": "https://asi.nic.in/",
+          "note": "Site-specific official material."
+        },
+        {
+          "kind": "site",
+          "title": "IGNCA Southern Regional Centre, Bengaluru",
+          "url": "https://ignca.gov.in/regional-centers/southern-regional-centre/",
+          "note": "Local lectures and temple traditions."
+        }
+      ]
+    },
+    {
+      "id": "2027-08",
+      "title": "August — Sculpture and dance",
+      "focus": "Iconography; instruments in stone; limits of choreography claims",
+      "musicCue": "Instruments and dance poses in sculpture",
+      "templeCue": "Belur / Halebidu programmes",
+      "music": [
+        "Note instruments carved in stone; separate from living concert practice",
+        "Read limits of reading sculpture as choreography"
+      ],
+      "temple": [
+        "Selected Kramrisch chapters; South Indian iconography notes",
+        "Nataraja; forms of Shiva and Vishnu"
+      ],
+      "connect": "One motif: location, interpretation, source — what sculpture cannot tell us about dance.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Iconography or dance-history talk."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Kramrisch or specialist chapter."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "A dance or instrumental piece; keep sculpture claims sourced."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Motif / location / interpretation / source."
+        }
+      ],
+      "research": [
+        "Which dance-pose claims have a scholarly source?",
+        "Which instruments in sculpture match named concert instruments?"
+      ],
+      "field": "Belur or Halebidu (2–3 days) or a rich local sculptural programme; seek expert reading.",
+      "output": "Motif notes. Substack: what sculpture can and cannot say about dance.",
+      "links": [
+        {
+          "kind": "course",
+          "title": "Hindu Temples — Oxford Centre for Hindu Studies",
+          "url": "https://ochsonline.org/course/hindu-temples/",
+          "note": "Self-paced; seven sessions."
+        }
+      ]
+    },
+    {
+      "id": "2027-09",
+      "title": "September — Chola worlds",
+      "focus": "Chola temples, bronzes, patronage; Vijayanagara/Nayaka layers",
+      "musicCue": "Patronage and performance institutions",
+      "templeCue": "Thanjavur, Gangaikonda Cholapuram, Darasuram, Srirangam",
+      "music": [
+        "Note how patronage layers might affect repertoire questions — mark uncertain",
+        "Prepare listening list for Chidambaram / Chola field months"
+      ],
+      "temple": [
+        "Rhythms in Stone Chola sections; UNESCO Great Living Chola Temples",
+        "Temple economies and later transformations"
+      ],
+      "connect": "Draft which claims you will verify on the Chola circuit — architecture and music/institution.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Chola temple / bronze lecture."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "UNESCO + Menon Chola chapters."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Prepare Dikshitar/Tevaram pack for October."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Chola trail draft questions."
+        }
+      ],
+      "research": [
+        "Which on-site claims need ASI/UNESCO backing?",
+        "Book Chidambaram and Chola circuit travel by month end."
+      ],
+      "field": "Prepare detailed Chola field-study plan; book travel.",
+      "output": "Chola-temple trail collection draft. Substack: temples through patronage layers.",
+      "links": [
+        {
+          "kind": "site",
+          "title": "UNESCO: Great Living Chola Temples",
+          "url": "https://whc.unesco.org/en/list/250/",
+          "note": "Heritage overview and documentation.",
+          "pdfUrl": "https://whc.unesco.org/uploads/nominations/250bis.pdf"
+        },
+        {
+          "kind": "book",
+          "title": "Rhythms in Stone: The Temples of South India",
+          "author": "Indira Menon",
+          "isbn": "9788190359139",
+          "url": "https://books.google.com/books?id=Ym17YA_jhCgC",
+          "previewUrl": "https://books.google.com/books?id=Ym17YA_jhCgC",
+          "buyUrl": "https://www.amazon.com/Rhythms-stone-temples-South-India/dp/8190359134",
+          "coverUrl": "https://covers.openlibrary.org/b/isbn/9788190359139-M.jpg",
+          "note": "Temples, architecture, history and music. Preview on Google Books; buy a print copy."
+        }
+      ]
+    },
+    {
+      "id": "2027-10",
+      "title": "October — Chidambaram",
+      "focus": "Nataraja, Chitsabha, Tevaram, sacred dance",
+      "musicCue": "Tevaram + Dikshitar at Chidambaram",
+      "templeCue": "Layout, ritual, theology vs historical evidence",
+      "music": [
+        "Source pack: selected Tevaram, one or two Dikshitar compositions",
+        "Listen before travel; note what you will verify on site"
+      ],
+      "temple": [
+        "Temple history, architectural plan, scholarly articles",
+        "Theological interpretation vs historical evidence — keep separate"
+      ],
+      "connect": "Publish a structured Chidambaram trail with music references only where sourced.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Chidambaram / Nataraja preparation talk."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Source pack articles and plans."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Tevaram + Dikshitar for the site."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Trail draft with evidence lanes."
+        }
+      ],
+      "research": [
+        "Open questions to ask a guide or scholar on site",
+        "Which music–place links are established vs traditional?"
+      ],
+      "field": "1–2 days in Chidambaram. Observe respectfully; speak with a qualified guide if possible.",
+      "output": "Structured Chidambaram trail. Substack: Nataraja and sacred space long-form.",
+      "links": [
+        {
+          "kind": "site",
+          "title": "UNESCO: Great Living Chola Temples",
+          "url": "https://whc.unesco.org/en/list/250/",
+          "note": "Heritage overview and documentation.",
+          "pdfUrl": "https://whc.unesco.org/uploads/nominations/250bis.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2027-11",
+      "title": "November — Three Chola temples",
+      "focus": "Thanjavur – Darasuram – Gangaikonda Cholapuram",
+      "musicCue": "Comparative listening notes across the circuit",
+      "templeCue": "Scale, plan, sculpture, inscriptions, patronage",
+      "music": [
+        "Carry forward Chidambaram listening method to each site",
+        "Note institutions and festivals only with sources"
+      ],
+      "temple": [
+        "Review glossary and inscription notes",
+        "UNESCO and ASI material before visiting"
+      ],
+      "connect": "Three temples, three architectural voices — plus any sourced music/institution links.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Comparative Chola prep."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Site reports for the three temples."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Optional concert or recording tied to the region — mark claims."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Comparative trail entries."
+        }
+      ],
+      "research": [
+        "What differs in plan and sculptural programme across the three?",
+        "Which inscription points are published?"
+      ],
+      "field": "3–4 days for Thanjavur, Darasuram, Gangaikonda Cholapuram; consider a heritage guide.",
+      "output": "Comparative Chola trail. Substack: three temples, three voices.",
+      "links": [
+        {
+          "kind": "site",
+          "title": "UNESCO: Great Living Chola Temples",
+          "url": "https://whc.unesco.org/en/list/250/",
+          "note": "Heritage overview and documentation.",
+          "pdfUrl": "https://whc.unesco.org/uploads/nominations/250bis.pdf"
+        },
+        {
+          "kind": "site",
+          "title": "Archaeological Survey of India",
+          "url": "https://asi.nic.in/",
+          "note": "Site-specific official material."
+        }
+      ]
+    },
+    {
+      "id": "2027-12",
+      "title": "December — Synthesis",
+      "focus": "Independent temple–music study",
+      "musicCue": "Compositions and hymns in the finished trail",
+      "templeCue": "One temple study with open questions listed",
+      "music": [
+        "Assemble composition references with sources only",
+        "List listening uncertainties honestly"
+      ],
+      "temple": [
+        "Review the year's notes; choose one temple",
+        "Primary/secondary sources, photographs (local files), open questions"
+      ],
+      "connect": "Bring architecture, history, philosophy, literature and music together without forcing unsupported links.",
+      "sessions": [
+        {
+          "id": "A",
+          "label": "Session A — Learn",
+          "detail": "Gap-fill lecture or re-read for the chosen temple."
+        },
+        {
+          "id": "B",
+          "label": "Session B — Read",
+          "detail": "Final source assembly."
+        },
+        {
+          "id": "C",
+          "label": "Session C — Listen",
+          "detail": "Final listening pass for the trail."
+        },
+        {
+          "id": "D",
+          "label": "Session D — Connect",
+          "detail": "Finish study or digital trail; list future questions."
+        }
+      ],
+      "research": [
+        "What remains uncertain?",
+        "What could export to RagaTrails later with sources intact?"
+      ],
+      "field": "Complete a 1,500–2,000 word temple study or documented digital trail.",
+      "output": "Finished trail/study. Substack: What a year of listening to temples taught me.",
+      "links": []
+    }
+  ]
+}
